@@ -10,7 +10,7 @@ No advertising · No tracking · No account · Free of charge
 
 ### [⬇️ Download LOADLEO](../../releases/latest)
 
-<!-- until the first release -->**Version 1.0.0 is in its last tests and will be here soon.**<!-- end -->
+**Version 1.0.0 is in its last tests and will be here soon.**
 
 Android 10 or later · English, සිංහල, தமிழ்
 
@@ -20,13 +20,21 @@ Android 10 or later · English, සිංහල, தமிழ்
 
 <div align="center">
 
-| <img src="pictures/home.png" width="200" alt="The start page of the browser"> | <img src="pictures/quality.png" width="200" alt="A video with its qualities and sizes"> | <img src="pictures/downloads.png" width="200" alt="Three downloads at the same time"> | <img src="pictures/library.png" width="200" alt="The library with videos"> |
-|:---:|:---:|:---:|:---:|
-| **Start** | **Choose the quality** | **Fast downloads** | **Library** |
-| <img src="pictures/page.png" width="200" alt="A web page under the glass bar"> | <img src="pictures/photos.png" width="200" alt="The library with photos"> | <img src="pictures/music.png" width="200" alt="The music player"> | <img src="pictures/light.png" width="200" alt="The light look"> |
-| **Browser** | **Photos** | **Music player** | **Light look** |
+<img src="pictures/home.png" width="24%" alt="The start page of the browser">
+<img src="pictures/quality.png" width="24%" alt="A video with its qualities and sizes">
+<img src="pictures/downloads.png" width="24%" alt="Three downloads at the same time">
+<img src="pictures/library.png" width="24%" alt="The library with videos">
 
-<img src="pictures/player.png" width="820" alt="The video player, sideways">
+**Start · Quality and size · Fast downloads · Library**
+
+<img src="pictures/page.png" width="24%" alt="A web page under the glass bar">
+<img src="pictures/photos.png" width="24%" alt="The library with photos">
+<img src="pictures/music.png" width="24%" alt="The music player">
+<img src="pictures/light.png" width="24%" alt="The light look">
+
+**Browser · Photos · Music player · Light look**
+
+<img src="pictures/player.png" width="97%" alt="The video player, sideways">
 
 **Video player**
 
