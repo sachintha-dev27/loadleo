@@ -2,15 +2,13 @@
 
 <img src="pictures/icon.svg" width="112" alt="LOADLEO">
 
-# LOADLEO Download Manager 1.0.0
+# LOADLEO Download Manager 1.0.1
 
 **Download videos, music, photos and files. Browse without ads. Play everything.<br>One beautiful app for Android.**
 
 No advertising · No tracking · No account · Free of charge
 
 ### [⬇️ Download LOADLEO](../../releases/latest)
-
-**Version 1.0.0 is in its last tests and will be here soon.**
 
 Android 10 or later · English, සිංහල, தமிழ்
 
@@ -96,7 +94,7 @@ Android 10 or later · English, සිංහල, தமிழ்
 
 1. Open the [newest version](../../releases/latest) on your phone and tap the file.
 2. Android asks once whether your browser may install apps. Allow it and tap **Install**.
-3. Later versions are offered inside the app: Settings, About LOADLEO, Updates.
+3. The app tells you when there is a newer version: it asks GitHub once a day. You can switch that off, or look yourself, in Settings, About LOADLEO, Updates. Nothing is installed without your tap.
 
 **Is it the real file?** Compare its SHA-256 value with `SHA256SUMS` of the same release. In PowerShell: `Get-FileHash <file>`
 
