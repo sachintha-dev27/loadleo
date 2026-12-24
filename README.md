@@ -12,6 +12,8 @@ No advertising · No tracking · No account · Free of charge
 
 Android 10 or later · English, සිංහල, தமிழ்
 
+[සිංහලෙන් කියවන්න](README.si.md)
+
 </div>
 
 ---
