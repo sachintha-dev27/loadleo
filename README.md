@@ -94,7 +94,8 @@ Android 10 or later · English, සිංහල, தமிழ்
 
 1. Open the [newest version](../../releases/latest) on your phone and tap the file.
 2. Android asks once whether your browser may install apps. Allow it and tap **Install**.
-3. The app tells you when there is a newer version: it asks GitHub once a day. You can switch that off, or look yourself, in Settings, About LOADLEO, Updates. Nothing is installed without your tap.
+3. Android may say "App scan recommended", because the app is new. Tap **Scan app**, then **Install**.
+4. The app tells you when there is a newer version: it asks GitHub once a day. You can switch that off, or look yourself, in Settings, About LOADLEO, Updates. Nothing is installed without your tap.
 
 **Is it the real file?** Compare its SHA-256 value with `SHA256SUMS` of the same release. In PowerShell: `Get-FileHash <file>`
 
