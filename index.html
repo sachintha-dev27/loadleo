@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LOADLEO - download manager for Windows and Android</title>
+<meta name="description" content="LOADLEO downloads files, videos and torrents. For Windows PCs and for Android phones. No advertising, no account, free of charge.">
+<meta name="theme-color" content="#0b0b0d">
+<meta property="og:type" content="website">
+<meta property="og:title" content="LOADLEO - download manager for Windows and Android">
+<meta property="og:description" content="Files, videos and torrents. No advertising, no account, free of charge.">
+<meta property="og:image" content="https://sachintha-dev27.github.io/loadleo/img/share.png">
+<meta property="og:url" content="https://sachintha-dev27.github.io/loadleo/">
+<meta name="twitter:card" content="summary_large_image">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'self'; script-src 'self'; connect-src https://api.github.com; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<link rel="icon" href="img/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main" data-t="skip">Skip to the content</a>
+<header class="bar">
+  <a class="brand" href="#top"><img src="img/icon.svg" width="28" height="28" alt="">LOADLEO</a>
+  <nav aria-label="Page">
+    <a href="#pc">Windows</a><a href="#mobile">Android</a><a href="#install" data-t="n_install">Install</a><a href="#faq" data-t="n_faq">Questions</a>
+  </nav>
+  <button id="lang" type="button" lang="si">සිංහල</button>
+</header>
+
+<main id="main">
+<section class="top" id="top">
+  <img src="img/icon.svg" width="104" height="104" alt="">
+  <h1>LOADLEO</h1>
+  <p class="lead" data-t="lead">Downloads files, videos and torrents, on your PC and on your phone.</p>
+  <p class="dim" data-t="free">No advertising. No account. Free of charge.</p>
+  <div class="line" aria-hidden="true"><i></i></div>
+  <div class="go" id="go">
+    <a class="btn main" data-get="pc" href="https://github.com/sachintha-dev27/loadleo/releases"><b data-t="get_pc">Download for Windows</b><small data-info="pc">Windows 10, 11</small></a>
+    <a class="btn" data-get="apk" href="https://github.com/sachintha-dev27/loadleo/releases"><b data-t="get_apk">Download for Android</b><small data-info="apk">Android 10+</small></a>
+  </div>
+</section>
+
+<section id="pc" class="glass">
+  <h2><span class="tag">Windows</span> <span data-t="pc_h">PC version</span></h2>
+  <p data-t="pc_p">A download manager like the classic ones: click a link in the browser, a small window asks where to save it, and several connections fetch the file at once.</p>
+  <button class="shot" type="button"><img src="img/pc-main.webp" width="1120" height="772" loading="lazy" alt="The main window of the PC version with a running download"></button>
+  <ul class="list">
+    <li data-t="pc1">Several connections for one file, pause and resume, also after a lost connection</li>
+    <li data-t="pc2">Torrents and magnet links with libtorrent; you choose the files</li>
+    <li data-t="pc3">Videos and playlists of many sites, or only the sound as MP3 with the cover</li>
+    <li data-t="pc4">Built-in browser with an ad blocker, and an extension for Chrome and Edge</li>
+    <li data-t="pc5">Categories, search, schedule, speed limit, shut down when finished</li>
+    <li data-t="pc6">Finished files are checked by the virus scanner of your PC</li>
+  </ul>
+  <p class="need"><b data-t="need">You need</b> <span data-t="pc_need">Windows 10 or 11, 64-bit, about 400 MB of free space</span></p>
+  <p class="need"><b data-t="ver">Version</b> <span data-ver="pc">1.0.1</span> · <span data-size="pc"></span></p>
+  <a class="btn main" data-get="pc" href="https://github.com/sachintha-dev27/loadleo/releases"><b data-t="get_pc">Download for Windows</b></a>
+</section>
+
+<section id="mobile" class="glass">
+  <h2><span class="tag">Android</span> <span data-t="mo_h">Mobile version</span></h2>
+  <p data-t="mo_p">Browser, downloader, player and a private safe in one app.</p>
+  <div class="phones">
+    <button class="shot" type="button"><img src="img/m-home.webp" width="360" height="800" loading="lazy" alt="Start page of the browser in the mobile version"></button>
+    <button class="shot" type="button"><img src="img/m-quality.webp" width="360" height="800" loading="lazy" alt="Choosing the quality and size of a video"></button>
+    <button class="shot" type="button"><img src="img/m-downloads.webp" width="360" height="800" loading="lazy" alt="Three downloads at the same time"></button>
+    <button class="shot" type="button"><img src="img/m-library.webp" width="360" height="800" loading="lazy" alt="The library with videos"></button>
+  </div>
+  <ul class="list">
+    <li data-t="mo1">Videos, music, photos and files, three at a time, also with the app closed</li>
+    <li data-t="mo2">Quality and size are shown before the download starts</li>
+    <li data-t="mo3">Browser with tabs, private tabs, ad and tracker blocker</li>
+    <li data-t="mo4">Video and music player, MP3 with name and picture</li>
+    <li data-t="mo5">App lock and encrypted private files (AES-256)</li>
+    <li data-t="mo6">English, Sinhala and Tamil</li>
+  </ul>
+  <p class="need"><b data-t="need">You need</b> <span data-t="mo_need">Android 10 or later</span></p>
+  <p class="need"><b data-t="ver">Version</b> <span data-ver="apk">1.0.1</span> · <span data-size="apk"></span></p>
+  <p><a class="btn main" data-get="apk" href="https://github.com/sachintha-dev27/loadleo/releases"><b data-t="get_apk">Download for Android</b></a>
+  <a class="btn" data-get="apk64" href="https://github.com/sachintha-dev27/loadleo/releases"><b data-t="get_64">Smaller file for 64-bit phones</b><small data-size="apk64"></small></a></p>
+</section>
+
+<section class="glass">
+  <h2 data-t="cmp">What each version can do</h2>
+  <div class="wide"><table>
+    <thead><tr><th scope="col"></th><th scope="col">Windows</th><th scope="col">Android</th></tr></thead>
+    <tbody>
+      <tr><th scope="row" data-t="c1">Files, videos, music</th><td>✓</td><td>✓</td></tr>
+      <tr><th scope="row" data-t="c2">Torrents and magnet links</th><td>✓</td><td>–</td></tr>
+      <tr><th scope="row" data-t="c3">Built-in browser with ad blocker</th><td>✓</td><td>✓</td></tr>
+      <tr><th scope="row" data-t="c4">Extension for Chrome and Edge</th><td>✓</td><td>–</td></tr>
+      <tr><th scope="row" data-t="c5">Speed limit and schedule</th><td>✓</td><td>–</td></tr>
+      <tr><th scope="row" data-t="c6">Player and library</th><td>–</td><td>✓</td></tr>
+      <tr><th scope="row" data-t="c7">App lock, encrypted private files</th><td>–</td><td>✓</td></tr>
+      <tr><th scope="row" data-t="c8">Languages</th><td>English, සිංහල</td><td>English, සිංහල, தமிழ்</td></tr>
+    </tbody></table></div>
+</section>
+
+<section>
+  <h2 data-t="shots">Screenshots</h2>
+  <div class="grid">
+    <button class="shot" type="button"><img src="img/pc-add.webp" width="580" height="391" loading="lazy" alt="PC version: the small window that asks where to save a file"></button>
+    <button class="shot" type="button"><img src="img/pc-run.webp" width="510" height="614" loading="lazy" alt="PC version: progress and connections of a download"></button>
+    <button class="shot" type="button"><img src="img/pc-done.webp" width="510" height="355" loading="lazy" alt="PC version: download complete, with Open and Open folder"></button>
+    <button class="shot" type="button"><img src="img/pc-torrent.webp" width="1080" height="744" loading="lazy" alt="PC version: choosing the files of a torrent"></button>
+  </div>
+</section>
+
+<section id="install" class="glass">
+  <h2 data-t="n_install">Install</h2>
+  <div class="two">
+    <div><h3>Windows</h3><ol>
+      <li data-t="iw1">Download LOADLEO-Setup and open it.</li>
+      <li data-t="iw2">Windows SmartScreen may show "Windows protected your PC", because the file has no paid certificate and is new. Compare the SHA-256 value below. If it is the same, choose "More info", then "Run anyway".</li>
+      <li data-t="iw3">Follow the steps. Setup can also show you how to add the browser extension.</li></ol>
+      <p class="hash"><b>SHA-256</b> <code data-hash="pc">-</code></p></div>
+    <div><h3>Android</h3><ol>
+      <li data-t="ia1">Open this page on your phone and tap the button for Android.</li>
+      <li data-t="ia2">Android asks once whether your browser may install apps, because the app does not come from the Play Store. Allow it and tap Install.</li>
+      <li data-t="ia3">Android may offer to scan the app. Tap "Scan app", then "Install".</li></ol>
+      <p class="hash"><b>SHA-256</b> <code data-hash="apk">-</code></p></div>
+  </div>
+</section>
+
+<section class="glass">
+  <h2 data-t="new">What is new</h2>
+  <p data-t="new_p">1.0.1 is the first PC version with the name LOADLEO; before that it was called NEXLOAD. Torrents run in libtorrent, downloads from the browser open in a small window of their own, and the app looks for new versions by itself.</p>
+  <p><a href="https://github.com/sachintha-dev27/loadleo/releases" data-t="all">All versions on GitHub</a></p>
+</section>
+
+<section id="faq">
+  <h2 data-t="n_faq">Questions</h2>
+  <details><summary data-t="q1">Does it cost anything?</summary><p data-t="a1">No. There is no advertising and no account either.</p></details>
+  <details><summary data-t="q2">Does it work with every site?</summary><p data-t="a2">No. It does not get around copy protection (DRM), payment, logins or country locks. YouTube and others sometimes ask for a sign-in; then the download does not work.</p></details>
+  <details><summary data-t="q3">Is it safe?</summary><p data-t="a3">Files are checked and nothing is opened by itself, but no program protects completely. Websites see your IP address, and in a torrent the other people see it too, unless you use a VPN.</p></details>
+  <details><summary data-t="q4">What may I download?</summary><p data-t="a4">Your own files, free works, or what the owner allows. Respect the law of your country and the terms of the sites.</p></details>
+  <details><summary data-t="q5">How do I get new versions?</summary><p data-t="a5">Both apps ask GitHub once a day and tell you. Nothing is installed without your click.</p></details>
+</section>
+
+<section class="glass">
+  <h2 data-t="contact">Contact</h2>
+  <p><span data-t="contact_p">Something does not work? Write what you did and what happened. Everybody can read it, so please no private links or names.</span> <a href="https://github.com/sachintha-dev27/loadleo/issues" data-t="contact_a">Open an issue on GitHub</a></p>
+</section>
+</main>
+
+<footer><p class="dim" data-t="foot">In the pictures: Big Buck Bunny, Sintel and Elephants Dream, © Blender Foundation, CC BY; photos by NASA. This page sets no cookies. It asks GitHub for the newest version.</p></footer>
+<dialog id="big" aria-label="Picture"><button type="button" id="shut" aria-label="Close">✕</button><img alt=""></dialog>
+<script src="page.js"></script>
+</body>
+</html>
