@@ -50,12 +50,13 @@ if (/Android/i.test(navigator.userAgent)) {
   pc.classList.remove("main");
 }
 
-// Version, size and address of the files, from the newest release on GitHub. Without an answer the buttons lead to the list of releases.
+// Version, size and address of the files, from the releases on GitHub: PC and mobile have a release each, the newest one with the file counts. Without an answer the buttons lead to the list of releases.
 const want = { pc: /^LOADLEO-Setup-[\d.]+\.exe$/, apk: /^LOADLEO-[\d.]+-universal\.apk$/, apk64: /^LOADLEO-[\d.]+-arm64\.apk$/ };
 const mine = "https://github.com/sachintha-dev27/loadleo/releases/download/";
-fetch("https://api.github.com/repos/sachintha-dev27/loadleo/releases/latest").then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); }).then((d) => {
+fetch("https://api.github.com/repos/sachintha-dev27/loadleo/releases?per_page=30").then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); }).then((all) => {
+  const files = all.filter((r) => !r.draft && !r.prerelease).flatMap((r) => r.assets);
   for (const [k, re] of Object.entries(want)) {
-    const f = d.assets.find((a) => re.test(a.name));
+    const f = files.find((a) => re.test(a.name));
     if (!f || !f.browser_download_url.startsWith(mine)) continue;
     const v = f.name.match(/\d+(\.\d+)+/)[0], size = (f.size / 1048576).toFixed(0) + " MB";
     $(`[data-get="${k}"]`).forEach((e) => { e.href = f.browser_download_url; });
