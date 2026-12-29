@@ -86,7 +86,7 @@ Photos වල පේන්නේ app එකේ English පෙනුම. App එ�
 
 ### Install කරන විදිහ
 
-1. [අලුත්ම version එකෙන්](../../releases/tag/v1.0.1) `LOADLEO-Setup-1.0.1.exe` download කරලා open කරන්න. ඔක්කොම ඒක ඇතුළේ; 400 MB විතර ඉඩ ඕන. Administrator අවසර ඕන නෑ.
+1. [1.0.1 release එකෙන්](../../releases/tag/v1.0.1) `LOADLEO-Setup-1.0.1.exe` download කරලා open කරන්න. ඔක්කොම ඒක ඇතුළේ; 400 MB විතර ඉඩ ඕන. Administrator අවසර ඕන නෑ.
 2. "Windows protected your PC" කියලා එන්න පුළුවන්, මොකද file එකට සල්ලි දීලා ගන්න certificate එකක් නෑ, ඒක අලුත්. මුලින්ම SHA-256 අගය සමානද බලන්න: GitHub එකේ file එක ළඟ ඒක පේනවා; PC එකේ PowerShell වල `Get-FileHash <file>`. දෙකම සමාන නම් **More info**, ඊට පස්සේ **Run anyway**.
 3. Chrome සහ Edge වල downloads වලට: app එකේ **Settings > Browser** එකට ගිහින් පියවර තුන කරන්න.
 
