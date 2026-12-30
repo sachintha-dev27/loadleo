@@ -2,7 +2,7 @@
 
 <img src="pictures/icon.svg" width="112" alt="LOADLEO">
 
-# LOADLEO Download Manager 1.0.2
+# LOADLEO Download Manager
 
 **Download files, videos, music and torrents.<br>One app for your PC, one for your phone.**
 
@@ -13,7 +13,7 @@ No advertising · No tracking · No account · Free of charge
 | 💻 [PC version](#-pc-version-windows) | 📱 [Mobile version](#-mobile-version-android) |
 |:---:|:---:|
 | Windows 10 and 11, 64-bit | Android 10 or later |
-| `LOADLEO-Setup-1.0.2.exe` | `LOADLEO-1.0.2-….apk` |
+| `LOADLEO-Setup-1.0.3.exe` | `LOADLEO-1.0.2-….apk` |
 | English, සිංහල | English, සිංහල, தமிழ் |
 
 [සිංහලෙන් කියවන්න](README.si.md)
@@ -84,11 +84,11 @@ No advertising · No tracking · No account · Free of charge
 
 ### Install
 
-1. Download `LOADLEO-Setup-1.0.2.exe` from the [newest release](../../releases/latest) and open it. Everything is inside; about 400 MB of free space are needed. No administrator rights.
+1. Download `LOADLEO-Setup-1.0.3.exe` from the [newest release](../../releases/latest) and open it. Everything is inside; about 400 MB of free space are needed. No administrator rights.
 2. Windows SmartScreen may show "Windows protected your PC", because the file has no paid certificate and is new. Compare its SHA-256 value first: GitHub shows it beside the file; on your PC, `Get-FileHash <file>` in PowerShell. If both are the same, choose **More info**, then **Run anyway**.
 3. For the downloads of Chrome and Edge: open **Settings > Browser** in the app and follow the three steps there.
 
-**Updates:** the app asks GitHub once a day and tells you when there is a newer version. Nothing is installed without your click. `LOADLEO-Update.llu` in the release is the file it reads; you can also choose it by hand in **Settings > Update**.
+**Updates:** the app asks GitHub once a day and tells you when there is a newer version. The update is checked and then installed by itself when you close or open the app, or while nobody uses it; a switch in **Settings > Update** turns that off. `LOADLEO-Update.llu` in the release is the file it reads; you can also choose it by hand in **Settings > Update**.
 
 ### Good to know
 

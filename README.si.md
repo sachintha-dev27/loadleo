@@ -2,7 +2,7 @@
 
 <img src="pictures/icon.svg" width="112" alt="LOADLEO">
 
-# LOADLEO Download Manager 1.0.2
+# LOADLEO Download Manager
 
 **Files, videos, music, torrents download කරන්න.<br>PC එකට app එකක්, phone එකට app එකක්.**
 
@@ -13,7 +13,7 @@ Ads නෑ · Tracking නෑ · Account එකක් ඕන නෑ · නොම
 | 💻 [PC version එක](#-pc-version-windows) | 📱 [Mobile version එක](#-mobile-version-android) |
 |:---:|:---:|
 | Windows 10 සහ 11, 64-bit | Android 10 හෝ ඊට අලුත් |
-| `LOADLEO-Setup-1.0.2.exe` | `LOADLEO-1.0.2-….apk` |
+| `LOADLEO-Setup-1.0.3.exe` | `LOADLEO-1.0.2-….apk` |
 | සිංහල, English | සිංහල, English, தமிழ் |
 
 [Read this in English](README.md)
@@ -86,11 +86,11 @@ Photos වල පේන්නේ app එකේ English පෙනුම. App එ�
 
 ### Install කරන විදිහ
 
-1. [අලුත්ම release එකෙන්](../../releases/latest) `LOADLEO-Setup-1.0.2.exe` download කරලා open කරන්න. ඔක්කොම ඒක ඇතුළේ; 400 MB විතර ඉඩ ඕන. Administrator අවසර ඕන නෑ.
+1. [අලුත්ම release එකෙන්](../../releases/latest) `LOADLEO-Setup-1.0.3.exe` download කරලා open කරන්න. ඔක්කොම ඒක ඇතුළේ; 400 MB විතර ඉඩ ඕන. Administrator අවසර ඕන නෑ.
 2. "Windows protected your PC" කියලා එන්න පුළුවන්, මොකද file එකට සල්ලි දීලා ගන්න certificate එකක් නෑ, ඒක අලුත්. මුලින්ම SHA-256 අගය සමානද බලන්න: GitHub එකේ file එක ළඟ ඒක පේනවා; PC එකේ PowerShell වල `Get-FileHash <file>`. දෙකම සමාන නම් **More info**, ඊට පස්සේ **Run anyway**.
 3. Chrome සහ Edge වල downloads වලට: app එකේ **Settings > Browser** එකට ගිහින් පියවර තුන කරන්න.
 
-**Updates:** app එක දවසකට සැරයක් GitHub එකෙන් අහලා අලුත් version එකක් තියෙනවා නම් කියනවා. ඔයා ඔබන්නේ නැතුව මුකුත් install වෙන්නේ නෑ. Release එකේ තියෙන `LOADLEO-Update.llu` තමයි app එක බලන file එක; **Settings > Update** එකෙන් අතින් තෝරන්නත් පුළුවන්.
+**Updates:** app එක දවසකට සැරයක් GitHub එකෙන් අහලා අලුත් version එකක් තියෙනවා නම් කියනවා. Check කරලා, ඔයා app එක වහද්දි හෝ අරිද්දි, නැත්නම් කවුරුත් පාවිච්චි නොකරන වෙලාවක ඉබේම install කරනවා; **Settings > Update** එකෙන් ඒක off කරන්න පුළුවන්. Release එකේ තියෙන `LOADLEO-Update.llu` තමයි app එක බලන file එක; **Settings > Update** එකෙන් අතින් තෝරන්නත් පුළුවන්.
 
 ### දැනගන්න ඕන දේවල්
 
